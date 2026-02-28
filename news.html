@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Article</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<div class="container">
+<a href="index.html" class="logo">
+<span class="logo-qaz">QAZ</span><span class="logo-news">NEWS</span>
+</a>
+</div>
+</header>
+
+<main class="container article-page">
+
+<h1 id="articleTitle"></h1>
+<p id="articleMeta"></p>
+<img id="articleImage" class="article-img">
+<p id="articleText"></p>
+
+<button onclick="likeArticle()">Like</button>
+
+<h3>Related news</h3>
+<div id="relatedNews" class="news-grid"></div>
+
+<div class="article-ad"></div>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

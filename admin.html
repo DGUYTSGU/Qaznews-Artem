@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<div class="container">
+<a href="index.html" class="logo">
+<span class="logo-qaz">QAZ</span><span class="logo-news">NEWS</span>
+</a>
+</div>
+</header>
+
+<main class="container">
+
+<h2>Add News</h2>
+
+<input id="title" placeholder="Title">
+<input id="category" placeholder="Category">
+<input id="image" placeholder="Image URL">
+<textarea id="text" placeholder="Full text"></textarea>
+<button onclick="addNews()">Publish</button>
+
+<h2>All News</h2>
+<div id="adminList"></div>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
